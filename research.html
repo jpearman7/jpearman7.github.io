@@ -22,10 +22,10 @@ description: Research themes and projects by Joshua Pearman.
         {% if p.related %}<p class="meta">Related:
           {% for r in p.related %}{% if r.url %}<a href="{{ r.url }}">{{ r.text }}</a>{% else %}{{ r.text }}{% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}
         </p>{% endif %}
-        {% if p.figure %}<figure>
-          <img src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | escape }}">
-          {% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}
-        </figure>{% endif %}
+        {% for f in p.figures %}<figure>
+          <a href="{{ f.src | relative_url }}"><img src="{{ f.src | relative_url }}" alt="{{ f.alt | escape }}" loading="lazy"></a>
+          {% if f.caption %}<figcaption>{{ f.caption }}</figcaption>{% endif %}
+        </figure>{% endfor %}
         {% if p.more %}<p><a href="{{ p.more | relative_url }}">Read more</a></p>{% endif %}
       </article>
       {% endfor %}
