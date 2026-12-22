@@ -7,6 +7,9 @@ collaborators: "D. R. Carter, M. Shuffler, A. L. Thayer, and C. D. Nye"
 related:
   - text: "SIOP 2026 paper"
 figures:
+  - src: /assets/img/projects/team-mental-models-cycle.png
+    alt: "Flow diagram of two transition and action phase cycles, with a team mental model forming in the first transition and updating in the second."
+    caption: "TMM development in transition-action phase cycle."
   - src: /assets/img/projects/team-mental-models-approach.png
     alt: "Five-step pipeline: text data, DeBERTa embeddings extraction, EGA extraction, graph matching, TMM accuracy."
     caption: "Information accuracy measurement approach."

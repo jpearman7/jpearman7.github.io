@@ -31,7 +31,7 @@ collaborators: "A. Person and B. Person"      # optional
 related:                                      # optional
   - text: "Author et al., 2026, Journal"
     url: "https://doi.org/..."                # optional per item
-figures:                                      # optional, one or two
+figures:                                      # optional, shown in this order
   - src: /assets/img/projects/short-name-what.png
     alt: "What the figure shows"              # required
     caption: "Caption, with source and license for a published figure"   # optional
