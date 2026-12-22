@@ -6,4 +6,11 @@ order: 1
 collaborators: "D. R. Carter, M. Shuffler, A. L. Thayer, and C. D. Nye"
 related:
   - text: "SIOP 2026 paper"
+figures:
+  - src: /assets/img/projects/team-mental-models-approach.png
+    alt: "Five-step pipeline: text data, DeBERTa embeddings extraction, EGA extraction, graph matching, TMM accuracy."
+    caption: "Information accuracy measurement approach."
+  - src: /assets/img/projects/team-mental-models-networks.png
+    alt: "Two word networks with coloured clusters, one built from the task's referent instructions and one from a team's pre-brief discussion."
+    caption: "Example EGAs from task referent instructions and team pre-brief communications."
 ---

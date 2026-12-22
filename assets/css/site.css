@@ -46,8 +46,8 @@ main { display: flex; flex-direction: column; gap: 2.25rem; }
 .proj { display: flex; flex-direction: column; gap: 0.4rem; }
 .proj h3 { font-size: 1rem; font-weight: 600; }
 .meta { color: var(--muted); font-size: 0.92rem; max-width: 66ch; }
-.proj figure { margin-top: 0.6rem; max-width: 66ch; }
-.proj figure img { display: block; max-width: 100%; height: auto; }
+.proj figure { margin-top: 0.8rem; max-width: 44rem; }
+.proj figure img { display: block; max-width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 4px; }
 .proj figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 0.5rem; }
 
 .tabs { display: flex; flex-wrap: wrap; gap: 0 1.6rem; border-bottom: 1px solid var(--rule); }

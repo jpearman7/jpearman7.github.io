@@ -31,13 +31,16 @@ collaborators: "A. Person and B. Person"      # optional
 related:                                      # optional
   - text: "Author et al., 2026, Journal"
     url: "https://doi.org/..."                # optional per item
-figure: /assets/img/projects/short-name.png   # optional
-figure_alt: "What the figure shows"           # required if figure is set
-caption: "One-line caption"                   # optional
+figures:                                      # optional, one or two
+  - src: /assets/img/projects/short-name-what.png
+    alt: "What the figure shows"              # required
+    caption: "Caption, with source and license for a published figure"   # optional
 more: /research/short-name/                   # optional "Read more" link to a longer page
 ---
 One to three sentences describing the project, in Markdown. May be left empty.
 ```
+
+Figures go in `assets/img/projects/`, about 1400px wide, named `<project>-<what>.png`. Use the figure's original caption where there is one, and name the source and license for anything from a published paper. Clicking a figure opens it full size.
 
 A theme with one project shows it without a tab bar. Not shown on the site by design: funding, code or data links, and per-tab links.
 
