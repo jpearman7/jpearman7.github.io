@@ -28,9 +28,12 @@ tab: "Short tab label"          # two or three words
 theme: teams                    # must match a `key` in _themes/
 order: 3                        # position among the theme's tabs
 collaborators: "A. Person and B. Person"      # optional
-related:                                      # optional
-  - text: "Author et al., 2026, Journal"
-    url: "https://doi.org/..."                # optional per item
+papers:                                       # optional; shown as a "Papers" list
+  - text: "Authors (2026). Title. <i>Journal</i>."     # the full citation
+    url: "https://doi.org/..."                # optional
+    abstract: |                               # optional; adds an "Abstract" drop-down under the citation
+      The paper's abstract, copied word for word. Markdown is allowed,
+      and a blank line starts a new paragraph.
 figures:                                      # optional, shown in this order
   - src: /assets/img/projects/short-name-what.png
     alt: "What the figure shows"              # required
@@ -39,6 +42,8 @@ more: /research/short-name/                   # optional "Read more" link to a l
 ---
 One to three sentences describing the project, in Markdown. May be left empty.
 ```
+
+Abstracts are copied from the paper exactly; never write or summarize one. If a paper has no abstract to hand, leave `abstract` out.
 
 Figures go in `assets/img/projects/`, about 1400px wide, named `<project>-<what>.png`. Use the figure's original caption where there is one, and name the source and license for anything from a published paper. Clicking a figure opens it full size.
 
@@ -50,7 +55,7 @@ Create `_themes/<key>.md` with `key`, `title` and `order` in the front matter. T
 
 ## Rules that prevent broken builds
 
-- Wrap every YAML string value in double quotes. A bare colon in a title has broken the deploy before.
+- Wrap every YAML string value in double quotes. A bare colon in a title has broken the deploy before. The one exception is `abstract: |`, where the text goes on the indented lines below and needs no quotes.
 - In `_data/publications.yml`, `doi` is the bare DOI with no `https://doi.org/` prefix.
 - Take DOIs from the paper or the CV. Never guess one.
 

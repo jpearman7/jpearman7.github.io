@@ -46,6 +46,15 @@ main { display: flex; flex-direction: column; gap: 2.25rem; }
 .proj { display: flex; flex-direction: column; gap: 0.4rem; }
 .proj h3 { font-size: 1rem; font-weight: 600; }
 .meta { color: var(--muted); font-size: 0.92rem; max-width: 66ch; }
+.papers { margin-top: 0.4rem; max-width: 44rem; font-size: 0.92rem; }
+.papers h4 { margin: 0 0 0.35rem; font-size: 0.92rem; font-weight: 600; }
+.papers ul { display: flex; flex-direction: column; gap: 0.7rem; }
+.papers details { margin-top: 0.25rem; }
+.papers summary { color: var(--muted); cursor: pointer; width: fit-content; }
+.papers summary:hover { color: var(--fg); }
+.abstract { margin-top: 0.4rem; padding-left: 1rem; color: var(--muted); }
+.abstract > * + * { margin-top: 0.7em; }
+.abstract strong { color: var(--fg); font-weight: 600; }
 .proj figure { margin-top: 0.8rem; max-width: 44rem; }
 .proj figure img { display: block; max-width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 4px; }
 .proj figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 0.5rem; }
