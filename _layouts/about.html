@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="row">
+  <div class="label"><img class="photo" src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="{{ site.title }}" width="480" height="480"></div>
+  <div class="prose">
+{{ content }}
+  </div>
+</div>
+<div class="row ruled">
+  <h2 class="label">Elsewhere</h2>
+  <ul class="links">
+    <li><a href="{{ site.cv | relative_url }}">CV (PDF)</a></li>
+    {% for link in site.links %}<li><a href="{{ link.url }}">{{ link.name }}</a></li>
+    {% endfor %}<li>{{ site.email_text }}</li>
+  </ul>
+</div>

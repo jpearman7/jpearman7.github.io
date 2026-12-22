@@ -1,0 +1,63 @@
+# Joshua Pearman's research site
+
+A three-page Jekyll site served by GitHub Pages from `main`: About (`/`), Research (`/research/`), Publications (`/publications/`). There is no theme; all layout lives in this repo. Keep it simple and plain.
+
+Joshua writes all prose himself (bio, theme paragraphs, project descriptions). Do not draft or reword that text unless he asks. Leave a description empty rather than inventing one.
+
+## Where things live
+
+| To change | Edit |
+|---|---|
+| Bio | body of `index.md` |
+| Name, role line, CV path, links, email text | `_config.yml` |
+| A research theme (title, order, intro paragraph) | a file in `_themes/` |
+| A project (one tab on the Research page) | a file in `_projects/` |
+| Publications | `_data/publications.yml` |
+| Page structure | `_layouts/`, `research.html`, `publications.html` |
+| Styles, tab behaviour | `assets/css/site.css`, `assets/js/tabs.js` |
+| Photo, CV | `assets/img/photo.jpg`, `assets/files/pearman_cv.pdf` |
+
+## Adding a project
+
+Create `_projects/<short-name>.md`. Adding the file adds the tab; no layout changes are needed.
+
+```
+---
+title: "Full project title"
+tab: "Short tab label"          # two or three words
+theme: teams                    # must match a `key` in _themes/
+order: 3                        # position among the theme's tabs
+collaborators: "A. Person and B. Person"      # optional
+related:                                      # optional
+  - text: "Author et al., 2026, Journal"
+    url: "https://doi.org/..."                # optional per item
+figure: /assets/img/projects/short-name.png   # optional
+figure_alt: "What the figure shows"           # required if figure is set
+caption: "One-line caption"                   # optional
+more: /research/short-name/                   # optional "Read more" link to a longer page
+---
+One to three sentences describing the project, in Markdown. May be left empty.
+```
+
+A theme with one project shows it without a tab bar. Not shown on the site by design: funding, code or data links, and per-tab links.
+
+## Adding a theme
+
+Create `_themes/<key>.md` with `key`, `title` and `order` in the front matter. The body is the theme's intro paragraph and may be empty.
+
+## Rules that prevent broken builds
+
+- Wrap every YAML string value in double quotes. A bare colon in a title has broken the deploy before.
+- In `_data/publications.yml`, `doi` is the bare DOI with no `https://doi.org/` prefix.
+- Take DOIs from the paper or the CV. Never guess one.
+
+## Checking a change
+
+GitHub Pages builds with Jekyll 3.10. To build locally without Bundler:
+
+```
+gem install jekyll -v 3.10.0
+JEKYLL_NO_BUNDLER_REQUIRE=true jekyll build
+```
+
+Roblox work is not described on the site beyond the role line until Joshua says what can be public.

@@ -1,24 +1,46 @@
-main:
+# One group per heading on the Publications page; entries appear in the order written here.
+# Always wrap values in double quotes: a bare colon inside a title breaks the site build.
+# "doi" is the bare DOI (no https://doi.org/ in front). Leave it out if there is none.
 
-  - title: "Cultivating teamwork in esports: a framework for assessment and training"
-    authors: S. A. Boettcher, M. J. Brunell, D. J. Griffin, <strong>Joshua J. Pearman</strong>, & A. L. Katz
-    outlet: "Team Performance Management: An International Journal, 2025, 31(5-6), 390-407"
-    doi: https://doi.org/10.1108/TPM-09-2023-0068
-    # url:
-    # image: ./assets/img/teaser_example_2.png
+- title: Articles and chapters
+  items:
+    - authors: "Raghavan, M., Griffin, D. J., Boettcher, S. A., Brunell, M. J., & Pearman, J. J."
+      year: "in press"
+      title: "The ABC–DEFs of HATs: A cyber-social paradigm for human-AI teaming."
+      venue: "In E. K. Chiou, D. S. Lange, J. H. Wong, & J. Marble (Eds.), <i>Advancements in Human Agent Teaming Research Infrastructure: Testbeds, Metrics, and Concepts</i>. CRC Press."
 
-  - title: "The Big Five Across Socioeconomic Status: Measurement Invariance, Relationships, and Age Trends"
-    authors: Bradley T. Hughes*, Cory K. Costello, <strong>Joshua Pearman</strong>, Pooya Razavi, Cianna Bedford-Petersen, Rita M. Ludwig, Sanjay Srivastava (*Corresponding authors)
-    outlet: Collabra Psychology, 2021
-    url: https://online.ucpress.edu/collabra/article/7/1/24431/117346/The-Big-Five-Across-Socioeconomic-Status
-    doi: https://doi.org/10.1525/collabra.24431
-    # image: ./assets/img/teaser_example_2.png
+    - authors: "Carter, D., Lungeanu, A., Pearman, J. J., Carter, N., Bauer, L., Pendergraft, J., … & Contractor, N."
+      year: "2026"
+      title: "Collective attention in virtual teams: A pathway for mitigating communication delays."
+      venue: "<i>Personnel Psychology</i>."
+      doi: "10.1111/peps.70024"
 
+    - authors: "Boettcher, S. A., Brunell, M. J., Griffin, D. J., Pearman, J. J., & Katz, A. L."
+      year: "2025"
+      title: "Cultivating teamwork in esports: A framework for assessment and training."
+      venue: "<i>Team Performance Management: An International Journal</i>, 31(5-6), 390–407."
+      doi: "10.1108/TPM-10-2024-0124"
 
-  - title: "What is ‘Functional’ About Distributed Leadership in Teams?"
-    authors: <strong>Joshua Pearman</strong>, Emily Gerkin, Dorothy R. Carter
-    outlet: The SAGE Handbook of Leadership, 2023.
-    url: https://sk.sagepub.com/hnbk/edvol/the-sage-handbook-of-leadership-2e/chpt/7-what-is-functional-about-distributed-leadership
-    doi: 10.4135/9781529781892.n9
-    # notes: Oral Presentation
-    # image: ./assets/img/teaser_example.png
+    - authors: "Pearman, J. J., Gerkin, E., & Carter, D. R."
+      year: "2023"
+      title: "What is 'functional' about distributed leadership in teams?"
+      venue: "In D. Schedlitzki, M. Larsson, B. Carroll, M. C. Bligh, & O. Epitropaki (Eds.), <i>The Sage Handbook of Leadership</i> (2nd ed., pp. 72–82). SAGE Publications."
+      doi: "10.4135/9781529781892.n9"
+
+    - authors: "Hughes, B. T., Costello, C. K., Pearman, J. J., Razavi, P., Bedford-Petersen, C., Ludwig, R. M., & Srivastava, S."
+      year: "2021"
+      title: "The Big Five across socioeconomic status: Measurement invariance, relationships, and age trends."
+      venue: "<i>Collabra: Psychology</i>, 7(1), 24431."
+      doi: "10.1525/collabra.24431"
+
+- title: Conference presentations
+  items:
+    - authors: "Pearman, J. J., Carter, D. R., Shuffler, M., Thayer, A. L., & Nye, C. D."
+      year: "2026, April"
+      title: "Estimating the accuracy of team mental models through transition-phase information-sharing: A neural graph matching approach."
+      venue: "Society for Industrial and Organizational Psychology Annual Conference, New Orleans, LA."
+
+    - authors: "Pearman, J. J., & Nye, C. D."
+      year: "2026, April"
+      title: "Using LLMs to evaluate the overlap between personality and vocational interests."
+      venue: "Society for Industrial and Organizational Psychology Annual Conference, New Orleans, LA."
