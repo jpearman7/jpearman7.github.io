@@ -1,0 +1,36 @@
+---
+layout: default
+title: Research
+permalink: /research/
+description: Research themes and projects by Joshua Pearman.
+---
+{% assign themes = site.themes | sort: "order" %}
+{% for theme in themes %}
+{% assign projects = site.projects | where: "theme", theme.key | sort: "order" %}
+<section class="row{% unless forloop.first %} ruled{% endunless %}">
+  <h2 class="label">{{ theme.title }}</h2>
+  <div class="theme-body">
+    {% assign intro = theme.content | strip %}
+    {% if intro != "" %}<div class="prose">{{ theme.content }}</div>{% endif %}
+    <div class="projects" data-tabs>
+      {% for p in projects %}
+      <article class="proj" data-tab="{{ p.tab | default: p.title | escape }}">
+        <h3>{{ p.title }}</h3>
+        {% assign body = p.content | strip %}
+        {% if body != "" %}<div class="prose">{{ p.content }}</div>{% endif %}
+        {% if p.collaborators %}<p class="meta">With {{ p.collaborators }}</p>{% endif %}
+        {% if p.related %}<p class="meta">Related:
+          {% for r in p.related %}{% if r.url %}<a href="{{ r.url }}">{{ r.text }}</a>{% else %}{{ r.text }}{% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}
+        </p>{% endif %}
+        {% if p.figure %}<figure>
+          <img src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | escape }}">
+          {% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}
+        </figure>{% endif %}
+        {% if p.more %}<p><a href="{{ p.more | relative_url }}">Read more</a></p>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endfor %}
+<script src="{{ '/assets/js/tabs.js' | relative_url }}"></script>

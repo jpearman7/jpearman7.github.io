@@ -1,0 +1,17 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+description: Publications and conference presentations by Joshua Pearman.
+---
+{% assign me = '<strong>' | append: site.cite_name | append: '</strong>' %}
+{% for group in site.data.publications %}
+<section class="row{% unless forloop.first %} ruled{% endunless %}">
+  <h2 class="label">{{ group.title }}</h2>
+  <ol class="pubs">
+    {% for pub in group.items %}
+    <li>{{ pub.authors | replace: site.cite_name, me }} ({{ pub.year }}). {{ pub.title }}{% if pub.venue %} {{ pub.venue }}{% endif %}{% if pub.doi %} <a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif %}</li>
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}
